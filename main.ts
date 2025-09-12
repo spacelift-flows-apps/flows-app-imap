@@ -75,12 +75,14 @@ Connect to IMAP servers to monitor email folders and receive new email notificat
       description: "IMAP server hostname (e.g., imap.gmail.com)",
       type: "string",
       required: true,
+      fixed: true,
     },
     user: {
       name: "Email Address",
       description: "Your email address for authentication",
       type: "string",
       required: true,
+      fixed: true,
     },
     password: {
       name: "Password",
