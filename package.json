@@ -4,7 +4,7 @@
     "@slflows/sdk": "^0.0.8",
     "typescript": "^5.8.3",
     "imapflow": "^1.0.167",
-    "mailparser": "^3.7.1"
+    "mailparser": "^3.9.3"
   },
   "devDependencies": {
     "@types/node": "^24.0.7",
