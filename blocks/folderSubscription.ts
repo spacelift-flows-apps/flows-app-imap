@@ -76,6 +76,7 @@ export const folderSubscription: AppBlock = {
   name: "Folder Subscription",
   description: "Subscribe to an IMAP folder and receive events for new emails",
   category: "Email",
+  entrypoint: true,
 
   async onSync({ app, block }) {
     const { value: lastUid } = await kv.block.get(LAST_UID_KEY);
